@@ -62,6 +62,215 @@ header{
     padding: 10px 15px;
     border-radius: 5px;
     font-family: var(--font-body);
-    font-size: var(--font-size-bodyy);
+    font-size: var(--font-size-body);
     font-weight: 700;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 60px;
+    padding-left: 60px;
+    gap: 20px;
+    height: 80vh ;
+    background-image: url(../assets/images/image\ 2.svg);
+    background-repeat: no-repeat;
+    background-size: cover ;
+    background-color: var(--color-black);
+    
+}
+h1{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h1);
+    font-family: var(--font-title);
+    width: 492px;
+    font-weight: 400;
+}
+
+h1 span{
+    color: var(--color-brand);
+}
+
+main p{
+    color: var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 480px;
+}
+
+main nav{
+    display: flex;
+    gap: 20px;
+}
+
+.btnPrimary , .btnOutline{
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-family: var(--font-body);
+    font-weight: 700;
+}
+
+.btnPrimary{
+    background-color: var(--color-brand);
+    color: var(--color-black);
+    
+}
+
+.btnOutline{
+    color: var(--color-brand);
+    border: 1px solid var(--color-brand);
+    background-color: var(--color-black);
+  
+}
+.card-genre{
+    position: relative;
+}
+
+.details-genre{
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: var(--color-foreground);
+}
+
+.details-genre h3{
+    font-family: var(--font-title);
+    font-weight: 400;
+    font-size: var(--font-size-h3);
+}
+
+.details-genre p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.section-genre{
+    display: flex;
+    justify-content: center;
+    padding: 60px 0;
+    background-color: var(--color-black);
+}
+
+.section-genre > div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.section-genre h2{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-width: 400;
+}
+
+.section-genre h2 span{
+    color: var(--color-brand);
+}
+
+.container-genre{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap: 20px;
+}
+
+.sec-movies{
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-gray);
+    padding: 60px 0px;
+}
+
+.sec-movies-cont{
+    display: flex;
+    flex-direction: column;
+    gap:40px;
+}
+
+.sec-movies-cont h2{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.sec-movies-cont span{
+    color: var(--color-brand);
+}
+
+.container-movies{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.sec-differentiators{
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-black);
+    padding: 60px 0px;
+}
+
+.diff-content h2{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.diff-content h2 span{
+    color: var(--color-brand);
+}
+
+.diff-content p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    width: 321px;
+}
+
+.sec-differentiators > div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.diff-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    background-color: var(--color-gray);
+    border-radius: 5px;
+    padding: 30px;
+}
+
+.diff-card h3{
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 400;
+}
+
+.diff-card p {
+    color: var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    font-weight: 400;
+    width: 214px;
+    text-align: center;
+}
+
+.diff-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+footer{
+    padding: 60px 0;
+    text-align: center;
+    background-color: #000;
+    color: var(--color-foreground);
+    font-family: var(--font-body);
 }
